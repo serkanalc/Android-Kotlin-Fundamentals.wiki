@@ -1,6 +1,6 @@
 ## :house: Home
 
-- Home Page
+- [Home Page](https://github.com/serkanalc/Android-Kotlin-Fundamentals/wiki)
 
 *******
 
