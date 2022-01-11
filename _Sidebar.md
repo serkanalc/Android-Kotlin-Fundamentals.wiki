@@ -7,6 +7,7 @@
 ### :computer: ToDo
 
 - [ToDo List](https://github.com/serkanalc/Android-Kotlin-Fundamentals/wiki/ToDo)
+- [Updates](https://github.com/serkanalc/Android-Kotlin-Fundamentals/wiki/Updates)
 
 *******
 
