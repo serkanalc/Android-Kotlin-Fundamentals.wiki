@@ -12,6 +12,6 @@
 
 ### :busts_in_silhouette: Team Members
 
-- Serkan Alc
+- [Serkan Alc](https://github.com/serkanalc/Android-Kotlin-Fundamentals/wiki/Serkan-Alc)
 - Ceren Tunay
 - Begüm yolcu 
