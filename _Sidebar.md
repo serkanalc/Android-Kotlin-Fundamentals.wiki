@@ -1,14 +1,14 @@
-## :house: Home
+### :house: Home
 
 - [Home Page](https://github.com/serkanalc/Android-Kotlin-Fundamentals/wiki)
 
 *******
 
-ToDo List
+### :computer: ToDo List
 
 *******
 
-## :busts_in_silhouette: Team Members
+### :busts_in_silhouette: Team Members
 
 - Serkan Alc
 - Ceren Tunay
