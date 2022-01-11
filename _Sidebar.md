@@ -14,4 +14,4 @@
 
 - [Serkan Alc](https://github.com/serkanalc/Android-Kotlin-Fundamentals/wiki/Serkan-Alc)
 - Ceren Tunay
-- Begüm yolcu 
+- [Begüm Yolcu](https://github.com/serkanalc/Android-Kotlin-Fundamentals/wiki/Beg%C3%BCm-Yolcu)
