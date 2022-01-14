@@ -6,7 +6,7 @@
 
 **13 Ocak** - [Part 5 - Activity & Fragment Lifecycles](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2005%20-%20Activity%20%26%20Fragment%20lifecyclelar%C4%B1%20) çevirisine devam ediliyor. Döküman 1, Aşama 3 bitti.
 
-**12 Ocak** - [Part10 - Design For Everyone](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2010%20-%20Design%20For%20Everyone) çevirisine başlandı 
+**12 Ocak** - [Part 10 - Design For Everyone](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2010%20-%20Design%20For%20Everyone) çevirisine başlandı 
 
 **11 Ocak** - [Part 9 - Repository & WorkManager](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2009%20-%20Repository%20%26%20workManager%20)  çevirisi tamamlandı. [Projeleri](https://github.com/serkanalc/Android-Kotlin-Fundamentals-Projeler) GitHub'a yüklendi.
 
