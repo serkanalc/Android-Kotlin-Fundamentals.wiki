@@ -1,5 +1,7 @@
 ## Updates
 
+**17 Ocak** - Part 5 - Activity & Fragment Lifecycles [projeleri](https://github.com/serkanalc/Android-Kotlin-Fundamentals-Projeler) tamamlandı, GitHub'a eklendi.
+
 **14 Ocak** - [Part 5 - Activity & Fragment Lifecycles](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2005%20-%20Activity%20%26%20Fragment%20lifecyclelar%C4%B1%20) çevirisi bitti, Quiz'i eklendi.
 
 **14 Ocak** - [Part 7](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2007%20-%20Databases%20%26%20RecyclerView) ve [Part 9](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2009%20-%20Repository%20%26%20workManager%20) içindeki linkler düzeltildi.
