@@ -1,5 +1,7 @@
 ## Updates
 
+**21 Ocak** - [Part 6 - Architecture components](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2006%20-%20Architecture%20components) Doküman 1 ve Quiz çeviri tamamlandı.
+
 **17 Ocak** - Part 5 - Activity & Fragment Lifecycles [projeleri](https://github.com/serkanalc/Android-Kotlin-Fundamentals-Projeler) tamamlandı, GitHub'a eklendi.
 
 **14 Ocak** - [Part 5 - Activity & Fragment Lifecycles](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2005%20-%20Activity%20%26%20Fragment%20lifecyclelar%C4%B1%20) çevirisi bitti, Quiz'i eklendi.
