@@ -7,13 +7,13 @@ Bu repositorie'de Google'ın tamamıyla ücretsiz olarak sunduğu Android Kotlin
 - [x] [Build Your First App](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%201%20-%20Build%20Your%20First%20App)
 - [x] [Build an Interactive App](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%202%20-%20Build%20an%20interactive%20app)
 - [x] [Layouts](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%203%20-%20Layouts)
-- [ ] Navigation
+- [x] Navigation
 - [x] [Activity & Fragment Lifecycles](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%2005%20-%20Activity%20%26%20Fragment%20lifecyclelar%C4%B1%20)
 - [ ] Architecture Components
 - [x] [Databases & RecyclerView](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%207%20-%20Databases%20%26%20RecyclerView)
-- [ ] Connect to the Internet
+- [x] Connect to the Internet
 - [x] [Repository & WorkManager](https://github.com/serkanalc/Android-Kotlin-Fundamentals/tree/main/Part%209%20-%20Repository%20%26%20workManager%20)
-- [ ] Design For Everyone
+- [x] Design For Everyone
 - [ ] Quiz'ler
 
 
